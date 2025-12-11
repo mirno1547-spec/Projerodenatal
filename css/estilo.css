@@ -1,0 +1,186 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.pagina {
+  margin: auto;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+header {
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10vh;
+}
+
+#menuprincipal {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #008000;
+}
+h2 {
+  color: #ff0000;
+}
+
+#menuprincipal ul {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style: none;
+}
+
+.conteudo-central {
+  display: flex;
+  flex-direction: row;
+  height: 60vh;
+  width: 100%;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+footer {
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.barra-lateral {
+  width: 20%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+aside ul {
+  list-style-type: none;
+  padding: 10px;
+}
+.vermelho {
+  background-color: #ff0000;
+  color: #ffffff;
+}
+.verde {
+  background-color: #008000;
+  color: #ffffff;
+}
+.tamanhofonte {
+  text-align: center;
+  padding: 10px;
+  font-size: 30px;
+}
+hr {
+  border: none;
+  height: 5px;
+  background-color: #008000;
+}
+h1 {
+  color: #ff0000;
+  font-size: 400%;
+}
+.hamburger {
+  display: none;
+  font-size: 30px;
+  background: none;
+  border: none;
+}
+
+@media (max-width: 768px) {
+ 
+  
+  button{
+  color: #ffffff;
+  background-color: #008000;
+  border: none;
+  } 
+
+  .hamburger {
+    display: block;
+  }
+
+  #menuprincipal nav {
+    display: none;
+  }
+
+  #menuprincipal.active nav {
+    display: block;
+  }
+
+  #menuprincipal ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .e-central {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .conteudo-central {
+    height: auto;
+    padding: 20px 0;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  footer {
+    height: auto;
+    padding: 25px;
+  }
+  footer a {
+    text-decoration: underline;
+  }
+
+  main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 1024px) {
+  main {
+    width: 100%;
+  }
+  .barra-lateral {
+    width: 25%;
+  }
+}
+
+@media (min-width: 1366px) {
+  main {
+    width: 100%;
+  }
+  .barra-lateral {
+    width: 15%;
+  }
+}
